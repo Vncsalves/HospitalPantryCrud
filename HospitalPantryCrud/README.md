@@ -34,14 +34,14 @@ Abaixo estão os testes realizados nos principais endpoints da API:
 
 Neste teste, cadastramos um item no almoxarifado informando nome, descrição e quantidade inicial.
 
-![Registo de Aluno](Assets/POst.png)
+![Registo de Aluno](Assets/Post.png)
 
 
 ### 2\. Validação de Quantidade Negativa
 
 Teste comprovando que o sistema bloqueia a entrada de valores negativos, retornando um erro amigável.
 
-![Registo de Aluno](Assets/PostNegativo.png)
+![Registo de Aluno](Assets/Postnegativo.png)
 
 ### 3\. Listagem de Estoque (GET)
 
